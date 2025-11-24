@@ -117,7 +117,7 @@ SplashSignAI/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/SplashSignAI.git
+git clone https://github.com/ahmedsaadawi13/SplashSignAI.git
 cd SplashSignAI
 ```
 
@@ -662,7 +662,7 @@ This project is open-source and available under the MIT License.
 
 For issues and questions:
 - Create an issue on GitHub
-- Email: support@splashsignai.com
+- Email: ahmed.sha3ban13@gmail.com
 
 ---
 
